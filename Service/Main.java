@@ -1,9 +1,11 @@
+package Service;
 import java.util.List;
+import Models.Libro;
 
 public class Main {
     public static void main(String[] args) {
         // creazione biblioteca
-        Biblioteca b = new Biblioteca();
+        BibliotecaService b = new BibliotecaService();
         
         // creazione libri
         Libro l = new Libro("Il signore degli anelli", "J.R.R. Tolkien", 1954, false); 
@@ -27,18 +29,5 @@ public class Main {
         
         // provare a restituire il libro 
         b.restituisciLibro("L'erede dell'Impero");
-
-        System.out.println();
-        
-        // trovare il libro dal nome 
-        List<Libro> LibriTitolo = b.getLibrobyTitolo("L'erede dell'Impero");
-        // stampa del libro
-        System.out.println("I libri con il titolo scelto sono: ");
-        for(Libro lib: LibriTitolo){
-            System.out.println(lib.getTitolo() +", "+ lib.getAutore() +", "+ lib.getAnno() + ".");
-        }
-        
-
-        
     }
 }

@@ -1,3 +1,4 @@
+package Models;
 public class Utente {
 
     private String nome;

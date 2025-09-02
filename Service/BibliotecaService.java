@@ -1,6 +1,8 @@
+package Service;
 import java.util.*;
+import Models.Libro;
 
-public class Biblioteca {
+public class BibliotecaService {
         
     List<Libro> libreria = new ArrayList<>();
 
@@ -8,17 +10,6 @@ public class Biblioteca {
 
     public void addLibro(Libro libro){
         libreria.add(libro);
-    }
-
-    //  visualizzare l’elenco dei libri secondo il nome.
-    public List<Libro> getLibrobyTitolo(String Titolo){
-        List<Libro> libriTitolo = new ArrayList<>();
-        for(Libro l: libreria){
-            if(l.getTitolo().equalsIgnoreCase(Titolo)){
-                libriTitolo.add(l);
-            }
-        }
-        return libriTitolo;
     }
 
     // visualizzare tutti i libri non prenotati
@@ -46,8 +37,7 @@ public class Biblioteca {
         }
     }
 
-    
-    // contollo e restituzione libro
+    // contollo e restituzione del libro se prenotato
     public void restituisciLibro(String Titolo){
         for(Libro l: libreria){
             if(l.getTitolo() == Titolo){
