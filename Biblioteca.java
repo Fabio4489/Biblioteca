@@ -12,9 +12,18 @@ public class Biblioteca {
 
     //  visualizzare l’elenco dei libri presenti.
 
-    public List<Libro> getLibri(){
-        return libreria;
+    public Libro getLibrobyTitolo(String Titolo){
+        Libro risultatoRicerca = null;
+        for(Libro l: libreria){
+            if(l.getTitolo() == Titolo){
+                risultatoRicerca = l;
+            }
+        }
+        return risultatoRicerca;
     }
 
+
+    // ricerca libro per titolo
+    // Eliminare la funzione di visualizzazione completa dell’elenco
 
 }
