@@ -48,4 +48,15 @@ public class BibliotecaService {
             }
         }
     }
+    
+    //  visualizzare l’elenco dei libri secondo il nome.
+    public List<Libro> getLibroByTitolo(String Titolo){
+        List<Libro> libriTitolo = new ArrayList<>();
+        for(Libro l: libreria){
+            if(l.getTitolo().equalsIgnoreCase(Titolo)){
+                libriTitolo.add(l);
+            }
+        }
+        return libriTitolo;
+    }
 }

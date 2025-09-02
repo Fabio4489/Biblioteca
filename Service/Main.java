@@ -29,5 +29,14 @@ public class Main {
         
         // provare a restituire il libro 
         b.restituisciLibro("L'erede dell'Impero");
+        
+        System.out.println();
+        // trovare il libro dal nome 
+        List<Libro> LibriTitolo = b.getLibroByTitolo("L'erede dell'Impero");
+        // stampa del libro
+        System.out.println("I libri con il titolo scelto sono: ");
+        for(Libro lib: LibriTitolo){
+            System.out.println(lib.getTitolo() +", "+ lib.getAutore() +", "+ lib.getAnno() + ".");
+        }
     }
 }

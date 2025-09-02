@@ -1,4 +1,4 @@
-### Le modifiche apportate durante gli aggiornamenti: 
+# Le modifiche apportate durante gli aggiornamenti: 
 ## AGGIORNAMENTO v1.1:
 - Eliminazione del "metodo getLibri()";
 - Implementare del meotodo di ricerca libro per titolo "getLibrobyTitolo()".
@@ -21,3 +21,6 @@
         - *Visualizzazione libri*;
         - *Restituzione*.
 - Rimozione della ricerca per titolo (regressione intenzionale causa : bugfix non completato, quindi funzionalità in sospeso).
+
+## AGGIORNAMENTO v2.1:
+- Reintroduzione del metodo di ricerca libro per titolo, che aveva già prima il controllo case-insensitive.- - La funzione di restituzione libro c'era già.
